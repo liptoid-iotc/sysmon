@@ -1,0 +1,159 @@
+/* ---------------------------------------------------------------------
+   IBM Carbon-inspired dark theme for the system monitor.
+   Palette:
+     bg-100  #161616   bg-90  #262626   bg-80  #393939   bg-70 #525252
+     text-primary #f4f4f4   text-secondary #c6c6c6   text-muted #8d8d8d
+     blue #0f62fe   green #24a148   red #fa4d56   yellow #f1c21b
+     purple #8a3ffc   teal #08bdba
+   --------------------------------------------------------------------- */
+
+window {
+    background-color: #161616;
+    color: #f4f4f4;
+    font-family: "IBM Plex Sans", "Noto Sans Arabic", sans-serif;
+}
+
+headerbar {
+    background-color: #262626;
+    color: #f4f4f4;
+    border: none;
+    box-shadow: none;
+    min-height: 42px;
+}
+
+headerbar .title {
+    font-weight: 600;
+    color: #f4f4f4;
+}
+
+headerbar button {
+    background: transparent;
+    border: none;
+    color: #c6c6c6;
+}
+
+notebook {
+    background-color: #161616;
+}
+
+notebook > header {
+    background-color: #161616;
+    border-bottom: 1px solid #393939;
+}
+
+notebook > header tabs tab {
+    background-color: #161616;
+    color: #8d8d8d;
+    padding: 10px 18px;
+    border: none;
+    border-bottom: 3px solid transparent;
+}
+
+notebook > header tabs tab:checked {
+    color: #f4f4f4;
+    border-bottom: 3px solid #0f62fe;
+    background-color: #1c1c1c;
+}
+
+notebook > header tabs tab:hover {
+    color: #f4f4f4;
+    background-color: #262626;
+}
+
+.card {
+    background-color: #262626;
+    border-radius: 4px;
+    border: 1px solid #393939;
+}
+
+.card-title {
+    color: #c6c6c6;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.metric-big {
+    color: #f4f4f4;
+    font-size: 30px;
+    font-weight: 300;
+}
+
+.metric-detail {
+    color: #8d8d8d;
+    font-size: 11px;
+}
+
+.accent-blue    { color: #4589ff; }
+.accent-green   { color: #42be65; }
+.accent-red     { color: #ff8389; }
+.accent-yellow  { color: #f1c21b; }
+.accent-purple  { color: #a56eff; }
+.accent-teal    { color: #3ddbd9; }
+
+treeview {
+    background-color: #161616;
+    color: #f4f4f4;
+    font-size: 12px;
+}
+
+treeview:selected {
+    background-color: #0f62fe;
+    color: #ffffff;
+}
+
+treeview header button {
+    background-color: #262626;
+    color: #c6c6c6;
+    border: none;
+    border-bottom: 1px solid #393939;
+    font-weight: 600;
+    font-size: 11px;
+    padding: 6px;
+}
+
+scrollbar {
+    background-color: #161616;
+}
+
+scrollbar slider {
+    background-color: #525252;
+    border-radius: 4px;
+    min-width: 8px;
+    min-height: 8px;
+}
+
+scrollbar slider:hover {
+    background-color: #6f6f6f;
+}
+
+label.summary {
+    color: #c6c6c6;
+    font-size: 12px;
+    padding: 6px 4px;
+}
+
+progressbar trough {
+    background-color: #393939;
+    min-height: 6px;
+    border-radius: 2px;
+}
+
+progressbar progress {
+    background-color: #0f62fe;
+    min-height: 6px;
+    border-radius: 2px;
+}
+
+progressbar.core-hot progress {
+    background-color: #fa4d56;
+}
+
+progressbar.core-warm progress {
+    background-color: #f1c21b;
+}
+
+.core-label {
+    color: #8d8d8d;
+    font-size: 10px;
+}
